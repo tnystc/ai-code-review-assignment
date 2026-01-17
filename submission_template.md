@@ -14,7 +14,7 @@
 - Incorrect denominator: In the original code, count variable includes non-cancelled orders which produces incorrect average.
 
 ### Edge cases & risks
-- Assumes every order contains "status" and "amount" keys and there is not any other key.
+- Assumes every order contains "status" and "amount" keys.
 - Assumes "amount" values are numeric.
 - Assumes keys are written case-sensitive.
 - Does not handle missing or malformed order entries.
